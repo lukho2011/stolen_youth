@@ -3,7 +3,7 @@ Theme Name: Stolen Youth
 Theme URI: https://github.com/lukho2011/stolen_youth
 Author: Stolen Youth
 Author URI: https://github.com/lukho2011
-Description: Premium streetwear storefront for Stolen Youth. Black and white dominant, red CTAs, yellow accents. WooCommerce ready, with a usable storefront fallback when WooCommerce is not active.
+Description: Premium streetwear storefront for Stolen Youth. Campaign black, off-white surfaces, champagne gold accents and crimson CTAs. WooCommerce ready, with a usable storefront fallback when WooCommerce is not active.
 Version: 0.1.0
 Requires at least: 6.0
 Tested up to: 6.7
@@ -18,21 +18,27 @@ WC tested up to: 9.4
 
 /* ---------------------------------------------------------------
    1. Design tokens
-   Black and white dominate. Red is reserved for primary actions,
-   sale indicators and highlights. Yellow carries secondary accents,
-   promotions and campaign moments.
+   Direction: GALXBOY-adjacent premium streetwear. Campaign black and
+   off-white product surfaces carry the page, champagne gold replaces
+   the flat yellow accent, and a sharp crimson is reserved for primary
+   actions and sale marks.
    --------------------------------------------------------------- */
 
 :root {
-	--sy-black: #0a0a0a;
-	--sy-ink: #121212;
-	--sy-panel: #161616;
-	--sy-white: #ffffff;
-	--sy-muted: #9b9b9b;
-	--sy-line: #262626;
-	--sy-red: #e10600;
-	--sy-red-dark: #b30500;
-	--sy-yellow: #ffe600;
+	--sy-black: #0b0b0c;
+	--sy-ink: #0f0f11;
+	--sy-panel: #17171a;
+	--sy-cream: #f0ebe2;
+	--sy-cream-dim: #ded7c9;
+	--sy-white: #f7f4ef;
+	--sy-muted: #9d978d;
+	--sy-muted-dark: #5f5a52;
+	--sy-line: #26262b;
+	--sy-line-soft: #35352f;
+	--sy-red: #d3202b;
+	--sy-red-dark: #a5151f;
+	--sy-gold: #c9a24a;
+	--sy-gold-soft: #e4c988;
 
 	--sy-font: "Helvetica Neue", Helvetica, Arial, "Inter", system-ui, sans-serif;
 	--sy-font-display: "Helvetica Neue", Helvetica, Arial, "Inter", system-ui, sans-serif;
@@ -87,7 +93,7 @@ a {
 }
 
 a:hover {
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 h1,
@@ -127,7 +133,7 @@ button {
 }
 
 :focus-visible {
-	outline: 2px solid var(--sy-yellow);
+	outline: 2px solid var(--sy-gold);
 	outline-offset: 3px;
 }
 
@@ -173,9 +179,9 @@ button {
 
 .sy-kicker::before {
 	content: "";
-	width: 8px;
-	height: 8px;
-	background-color: var(--sy-red);
+	width: 26px;
+	height: 1px;
+	background-color: var(--sy-gold);
 }
 
 .sy-section {
@@ -194,6 +200,7 @@ button {
 
 .sy-section__title {
 	font-size: clamp(28px, 4vw, 52px);
+	letter-spacing: -0.03em;
 	margin: 0;
 }
 
@@ -202,9 +209,9 @@ button {
 	font-weight: 700;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
-	border-bottom: 1px solid var(--sy-yellow);
+	border-bottom: 1px solid var(--sy-gold);
 	padding-bottom: 4px;
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 .sy-section__link:hover {
@@ -227,12 +234,12 @@ button {
 	background-color: var(--sy-red);
 	color: var(--sy-white);
 	font-family: var(--sy-font);
-	font-size: 12px;
+	font-size: 11px;
 	font-weight: 800;
-	letter-spacing: 0.2em;
+	letter-spacing: 0.22em;
 	text-transform: uppercase;
 	line-height: 1;
-	transition: background-color 0.2s var(--sy-ease), transform 0.2s var(--sy-ease);
+	transition: background-color 0.2s var(--sy-ease), color 0.2s var(--sy-ease), transform 0.2s var(--sy-ease);
 }
 
 .sy-btn:hover {
@@ -252,8 +259,8 @@ button {
 	color: var(--sy-black);
 }
 
-.sy-btn--yellow {
-	background-color: var(--sy-yellow);
+.sy-btn--gold {
+	background-color: var(--sy-gold);
 	color: var(--sy-black);
 }
 
@@ -267,22 +274,23 @@ button {
    --------------------------------------------------------------- */
 
 .sy-announcement {
-	background-color: var(--sy-yellow);
-	color: var(--sy-black);
+	background-color: var(--sy-black);
+	color: var(--sy-gold);
 	text-align: center;
-	font-size: 11px;
+	font-size: 10px;
 	font-weight: 700;
-	letter-spacing: 0.18em;
+	letter-spacing: 0.24em;
 	text-transform: uppercase;
-	padding: 10px 16px;
+	padding: 11px 16px;
+	border-bottom: 1px solid rgba(201, 162, 74, 0.32);
 }
 
 .sy-header {
 	position: sticky;
 	top: 0;
 	z-index: 90;
-	background-color: rgba(10, 10, 10, 0.92);
-	backdrop-filter: blur(12px);
+	background-color: rgba(11, 11, 12, 0.94);
+	backdrop-filter: blur(14px);
 	border-bottom: 1px solid var(--sy-line);
 }
 
@@ -317,7 +325,7 @@ button {
 }
 
 .sy-wordmark:hover span {
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 .sy-header .custom-logo {
@@ -352,7 +360,7 @@ button {
 	bottom: 0;
 	width: 100%;
 	height: 1px;
-	background-color: var(--sy-yellow);
+	background-color: var(--sy-gold);
 	transform: scaleX(0);
 	transform-origin: left;
 	transition: transform 0.25s var(--sy-ease);
@@ -364,7 +372,7 @@ button {
 }
 
 .sy-nav .current-menu-item > a {
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 .sy-header__tools {
@@ -418,14 +426,24 @@ button {
 	position: relative;
 	display: flex;
 	align-items: flex-end;
-	min-height: min(84vh, 760px);
-	padding-block: clamp(80px, 12vw, 160px) clamp(48px, 6vw, 80px);
+	min-height: min(88vh, 800px);
+	padding-block: clamp(88px, 13vw, 176px) clamp(52px, 7vw, 88px);
 	overflow: hidden;
 	background-color: var(--sy-black);
 	background-image:
-		radial-gradient(120% 90% at 80% 0%, rgba(225, 6, 0, 0.22) 0%, transparent 55%),
-		radial-gradient(80% 70% at 10% 100%, rgba(255, 230, 0, 0.12) 0%, transparent 60%),
-		linear-gradient(180deg, #101010 0%, #0a0a0a 100%);
+		radial-gradient(110% 80% at 78% 0%, rgba(201, 162, 74, 0.16) 0%, transparent 58%),
+		radial-gradient(70% 60% at 6% 96%, rgba(211, 32, 43, 0.14) 0%, transparent 62%),
+		linear-gradient(180deg, #131315 0%, var(--sy-black) 100%);
+}
+
+.sy-hero::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 1px;
+	background-image: linear-gradient(90deg, transparent 0%, rgba(201, 162, 74, 0.4) 50%, transparent 100%);
 }
 
 .sy-hero__media {
@@ -455,15 +473,15 @@ button {
 }
 
 .sy-hero__title {
-	font-size: clamp(52px, 11vw, 148px);
-	line-height: 0.85;
-	letter-spacing: -0.035em;
+	font-size: clamp(56px, 12vw, 168px);
+	line-height: 0.82;
+	letter-spacing: -0.04em;
 	margin: 0 0 28px;
 }
 
 .sy-hero__title em {
 	font-style: normal;
-	color: var(--sy-red);
+	color: var(--sy-gold);
 }
 
 .sy-hero__lead {
@@ -497,21 +515,21 @@ button {
 	padding: 28px;
 	border: 1px solid var(--sy-line);
 	background-color: var(--sy-panel);
-	background-image: linear-gradient(160deg, #1b1b1b 0%, #0d0d0d 100%);
+	background-image: linear-gradient(160deg, #191917 0%, #0c0c0d 100%);
 	overflow: hidden;
 	transition: border-color 0.25s var(--sy-ease), transform 0.25s var(--sy-ease);
 }
 
 .sy-collection:nth-child(2) {
-	background-image: linear-gradient(160deg, #1a0c0c 0%, #0d0d0d 100%);
+	background-image: linear-gradient(160deg, #1b1213 0%, #0c0c0d 100%);
 }
 
 .sy-collection:nth-child(3) {
-	background-image: linear-gradient(160deg, #1b1a0b 0%, #0d0d0d 100%);
+	background-image: linear-gradient(160deg, #1c180d 0%, #0c0c0d 100%);
 }
 
 .sy-collection:hover {
-	border-color: var(--sy-yellow);
+	border-color: var(--sy-gold);
 	transform: translateY(-4px);
 	color: inherit;
 }
@@ -522,7 +540,7 @@ button {
 	font-weight: 700;
 	letter-spacing: 0.22em;
 	text-transform: uppercase;
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 	margin-bottom: 10px;
 }
 
@@ -561,7 +579,7 @@ button {
 	display: block;
 	aspect-ratio: 3 / 4;
 	overflow: hidden;
-	background-color: var(--sy-panel);
+	background-color: var(--sy-cream);
 	border: 1px solid var(--sy-line);
 	transition: border-color 0.25s var(--sy-ease);
 }
@@ -574,7 +592,7 @@ button {
 }
 
 .sy-card:hover .sy-card__media {
-	border-color: #3a3a3a;
+	border-color: var(--sy-line-soft);
 }
 
 .sy-card:hover .sy-card__media img {
@@ -587,18 +605,18 @@ button {
 	justify-content: center;
 	width: 100%;
 	height: 100%;
-	background-image: linear-gradient(155deg, #1d1d1d 0%, #101010 60%, #1a0a0a 100%);
+	background-image: linear-gradient(155deg, #f7f3eb 0%, #e7e1d5 62%, #f1ece1 100%);
 	font-family: var(--sy-font-display);
 	font-size: clamp(40px, 5vw, 64px);
 	font-weight: 900;
 	letter-spacing: -0.04em;
-	color: #2e2e2e;
+	color: #cdc4b4;
 	text-transform: uppercase;
 	transition: color 0.3s var(--sy-ease);
 }
 
 .sy-card:hover .sy-card__placeholder {
-	color: #3d3d3d;
+	color: #b3a894;
 }
 
 .sy-badge {
@@ -612,24 +630,27 @@ button {
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
 	line-height: 1;
-	background-color: var(--sy-white);
-	color: var(--sy-black);
+	background-color: var(--sy-black);
+	color: var(--sy-gold-soft);
+	border: 1px solid rgba(201, 162, 74, 0.55);
 }
 
 .sy-badge--new {
-	background-color: var(--sy-yellow);
+	background-color: var(--sy-gold);
 	color: var(--sy-black);
+	border-color: transparent;
 }
 
 .sy-badge--sale {
 	background-color: var(--sy-red);
 	color: var(--sy-white);
+	border-color: transparent;
 }
 
 .sy-badge--bestseller {
-	background-color: transparent;
-	border: 1px solid var(--sy-white);
-	color: var(--sy-white);
+	background-color: var(--sy-black);
+	border: 1px solid var(--sy-black);
+	color: var(--sy-cream);
 }
 
 .sy-card__body {
@@ -648,7 +669,7 @@ button {
 }
 
 .sy-card__title a:hover {
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 .sy-card__price {
@@ -660,7 +681,7 @@ button {
 }
 
 .sy-card__price del {
-	color: #5d5d5d;
+	color: var(--sy-muted-dark);
 	margin-right: 8px;
 }
 
@@ -673,7 +694,7 @@ button {
 	font-size: 10px;
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
-	color: #5d5d5d;
+	color: var(--sy-muted-dark);
 }
 
 /* ---------------------------------------------------------------
@@ -681,9 +702,20 @@ button {
    --------------------------------------------------------------- */
 
 .sy-promo {
-	background-color: var(--sy-yellow);
+	background-color: var(--sy-cream);
 	color: var(--sy-black);
-	padding-block: clamp(48px, 6vw, 80px);
+	padding-block: clamp(56px, 7vw, 96px);
+	border-block: 1px solid var(--sy-cream-dim);
+}
+
+.sy-promo .sy-btn {
+	background-color: var(--sy-black);
+	color: var(--sy-cream);
+}
+
+.sy-promo .sy-btn:hover {
+	background-color: var(--sy-red);
+	color: var(--sy-white);
 }
 
 .sy-promo__inner {
@@ -708,7 +740,7 @@ button {
 	max-width: 460px;
 	margin: 0;
 	font-size: 15px;
-	color: #2b2b2b;
+	color: #555047;
 }
 
 /* ---------------------------------------------------------------
@@ -758,6 +790,47 @@ button {
 	padding-left: 18px;
 }
 
+/* Inverted, GALXBOY-style cream section used for the brand story. */
+.sy-section--cream {
+	background-color: var(--sy-cream);
+	color: var(--sy-black);
+	border-top: 0;
+}
+
+.sy-section--cream .sy-kicker {
+	color: var(--sy-muted-dark);
+}
+
+.sy-section--cream .sy-story__body {
+	color: #555047;
+}
+
+.sy-section--cream .sy-story__title {
+	color: var(--sy-black);
+}
+
+.sy-section--cream .sy-story__panel {
+	border-color: var(--sy-cream-dim);
+	background-image:
+		linear-gradient(135deg, rgba(211, 32, 43, 0.1) 0%, transparent 55%),
+		linear-gradient(320deg, rgba(201, 162, 74, 0.22) 0%, transparent 52%),
+		linear-gradient(180deg, #faf7f1 0%, #27180e 140%);
+}
+
+.sy-section--cream .sy-story__panel blockquote {
+	color: var(--sy-black);
+}
+
+.sy-section--cream .sy-btn--ghost {
+	border-color: var(--sy-black);
+	color: var(--sy-black);
+}
+
+.sy-section--cream .sy-btn--ghost:hover {
+	background-color: var(--sy-black);
+	color: var(--sy-cream);
+}
+
 /* ---------------------------------------------------------------
    11. Newsletter
    --------------------------------------------------------------- */
@@ -794,7 +867,7 @@ button {
 	min-width: 0;
 	padding: 17px 18px;
 	background-color: transparent;
-	border: 1px solid #3a3a3a;
+	border: 1px solid var(--sy-line-soft);
 	color: var(--sy-white);
 	font-size: 14px;
 	letter-spacing: 0.04em;
@@ -809,7 +882,7 @@ button {
 
 .sy-field:focus {
 	outline: none;
-	border-color: var(--sy-yellow);
+	border-color: var(--sy-gold);
 }
 
 .sy-newsletter__note {
@@ -817,7 +890,7 @@ button {
 	font-size: 11px;
 	letter-spacing: 0.12em;
 	text-transform: uppercase;
-	color: #5d5d5d;
+	color: var(--sy-muted-dark);
 }
 
 /* ---------------------------------------------------------------
@@ -848,7 +921,7 @@ button {
 	font-weight: 800;
 	letter-spacing: 0.2em;
 	text-transform: uppercase;
-	color: var(--sy-white);
+	color: var(--sy-gold);
 	margin-bottom: 16px;
 }
 
@@ -866,7 +939,7 @@ button {
 }
 
 .sy-footer li a:hover {
-	color: var(--sy-yellow);
+	color: var(--sy-gold);
 }
 
 .sy-footer__socials {
@@ -882,7 +955,7 @@ button {
 	letter-spacing: 0.18em;
 	text-transform: uppercase;
 	color: var(--sy-white);
-	border-bottom: 1px solid var(--sy-line);
+	border-bottom: 1px solid rgba(201, 162, 74, 0.4);
 	padding-bottom: 2px;
 }
 
@@ -896,7 +969,7 @@ button {
 	font-size: 11px;
 	letter-spacing: 0.12em;
 	text-transform: uppercase;
-	color: #5d5d5d;
+	color: var(--sy-muted-dark);
 }
 
 .sy-whatsapp {
@@ -909,7 +982,7 @@ button {
 	gap: 10px;
 	padding: 14px 20px;
 	border-radius: 999px;
-	background-color: var(--sy-yellow);
+	background-color: var(--sy-gold);
 	color: var(--sy-black);
 	font-size: 11px;
 	font-weight: 800;
@@ -945,8 +1018,8 @@ button {
 .sy-notice {
 	margin: 0 0 32px;
 	padding: 16px 18px;
-	border-left: 3px solid var(--sy-yellow);
-	background-color: #141414;
+	border-left: 3px solid var(--sy-gold);
+	background-color: var(--sy-ink);
 	color: var(--sy-muted);
 	font-size: 13px;
 	letter-spacing: 0.04em;

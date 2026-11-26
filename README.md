@@ -17,12 +17,12 @@ A custom, lightweight WordPress theme (`stolen-youth`) that:
 
 | Token  | Role                                                        |
 | ------ | ----------------------------------------------------------- |
-| Black  | Primary background and visual identity                      |
-| White  | Text, contrast, clean surfaces                              |
-| Red    | Important buttons, sale indicators, highlights              |
-| Yellow | Secondary accents, promotional and campaign highlights      |
+| Black  | Primary background and visual identity (`#0b0b0c`)          |
+| Cream  | Off-white product surfaces and inverted editorial sections  |
+| Gold   | Champagne gold (`#c9a24a`) — campaign accents and highlights |
+| Red    | Crimson (`#d3202b`) — primary CTAs and sale marks           |
 
-Black and white dominate; red and yellow are reserved accents. Personality: bold, youthful,
+Campaign black and off-white carry the page; gold and crimson are reserved accents. Personality: bold, youthful,
 urban, confident, contemporary, slightly rebellious, premium.
 
 Design direction: minimalist premium fashion e-commerce as the foundation, Nike-inspired

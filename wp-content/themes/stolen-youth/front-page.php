@@ -159,7 +159,7 @@ $sy_shop_url = sy_shop_url();
 		</div>
 	</section>
 
-	<section class="sy-section">
+	<section class="sy-section sy-section--cream">
 		<div class="sy-container sy-story">
 			<div>
 				<p class="sy-kicker"><?php esc_html_e( 'The brand', 'stolen-youth' ); ?></p>
